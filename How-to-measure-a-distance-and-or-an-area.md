@@ -7,7 +7,7 @@
   * Step 2. Convert several locations:
     - Right click on the map to add a location, a line with several vertices will appear: ![](https://github.com/ClemRz/TWCC/blob/master/wiki/images/en/line.png)
     - Right click again to add more vertices: ![](https://github.com/ClemRz/TWCC/blob/master/wiki/images/en/triangle.png)
-    - Move the with squares to move the location of the vertices.
+    - Move the white squares to move the location of the vertices.
     - Right click on a vertex to remove it.
 
   * Step 3. Look at the information on the bottom left of the screen:
