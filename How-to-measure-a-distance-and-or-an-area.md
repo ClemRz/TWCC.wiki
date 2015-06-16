@@ -13,4 +13,5 @@
     - Right click on a vertex to remove it.
 
   * Step 3. Look at the information on the bottom left of the screen:
-    - The total length and the area are computed: ![](https://github.com/ClemRz/TWCC/blob/master/wiki/images/en/metrics.png)
+    - The total length and the area are computed:
+![](https://github.com/ClemRz/TWCC/blob/master/wiki/images/en/metrics.png)
